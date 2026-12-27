@@ -1,7 +1,7 @@
 first of all in the filters we have the following 
 
  BookingStatus[
-        Pending = 0,
+        Pending = 0,  
         Confirmed = 1,
         Finished = 2,
         Cancelled = 3
